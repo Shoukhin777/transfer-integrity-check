@@ -1,0 +1,28 @@
+# Transfer Integrity Check
+
+> Verify whether two local files match by comparing streaming SHA-256 hashes and byte counts.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Two stable regular files
+- Outputs: Matching status, sizes and digests
+- Example: `python tool.py source.bin destination.bin`
+- Limitations: Does not authenticate file provenance; hashes may be sensitive.
+- Topics: backup, file-integrity, python, sha256, storage, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
